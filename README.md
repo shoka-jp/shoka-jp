@@ -16,11 +16,11 @@ I'm **shoka**, a software engineer in Shizuoka, Japan. I build tools that connec
 ## What I'm building
 
 <a href="https://shoka-jp.github.io/automotive-ai-skills/tools/obd2-preview.html"><img src="./assets/obd2-mcp.svg" width="420" alt="obd2-mcp — TypeScript MCP server for vehicle data. Explore simulated vehicle data in your browser." /></a>
-<a href="https://github.com/shoka-jp/automotive-ai-skills"><img src="./assets/automotive-ai-skills.svg" width="420" alt="automotive-ai-skills — 20 automotive AI workflows with English and Japanese documentation." /></a>
+<a href="https://github.com/shoka-jp/automotive-ai-skills"><img src="./assets/automotive-ai-skills.svg" width="420" alt="automotive-ai-skills — 20 automotive AI workflows with English, Japanese and Spanish documentation." /></a>
 
 **[obd2-mcp](https://github.com/shoka-jp/obd2-mcp)** connects MCP clients to OBD-II trouble codes, live sensors, and freeze-frame data. The included mock vehicle lets you try the tools **without a car or adapter**. Claude Desktop users can [install it as a one-file extension](https://github.com/shoka-jp/obd2-mcp#claude-desktop-install-as-an-extension). Since [v0.6.0](https://github.com/shoka-jp/obd2-mcp/releases/tag/v0.6.0), you can connect a real adapter just by asking Claude, without knowing a port name, and a [guided used-car check](https://github.com/shoka-jp/obd2-mcp/blob/main/docs/used-car-check.md) helps spot recently cleared trouble codes. It can compare two readings, for example before and after a test drive or a repair, and since [v0.9.0](https://github.com/shoka-jp/obd2-mcp/releases/tag/v0.9.0) it also reads the car's own self-test results and misfire counts per cylinder. It is listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.shoka-jp/obd2-mcp).
 
-**[automotive-ai-skills](https://github.com/shoka-jp/automotive-ai-skills)** provides **20 structured AI workflows** for diagnostics, maintenance, used-car inspection, and more, with English and Japanese documentation.
+**[automotive-ai-skills](https://github.com/shoka-jp/automotive-ai-skills)** provides **20 structured AI workflows** for diagnostics, maintenance, used-car inspection, and more, with English, Japanese and Spanish documentation.
 
 ### Contribute
 
